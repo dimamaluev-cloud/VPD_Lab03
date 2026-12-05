@@ -23,11 +23,12 @@ int main(void)
     char s2[] = "Привет";
     char s3[] = "ёж";
     char s4[] = "大学";
+    char s5[] = "😀";   // новая строка: эмодзи
 
-    // sizeof считаем здесь, пока s1..s4 ещё массивы
     dump_bytes("Hello", s1, sizeof(s1));
     dump_bytes("Привет", s2, sizeof(s2));
     dump_bytes("ёж", s3, sizeof(s3));
     dump_bytes("大学", s4, sizeof(s4));
+    dump_bytes("😀", s5, sizeof(s5));   // новый вызов
     return 0;
 }
