@@ -4,3 +4,4 @@ utf8
 types
 generator
 *.dSYM/
+wchar_demo
