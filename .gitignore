@@ -5,3 +5,4 @@ types
 generator
 *.dSYM/
 wchar_demo
+stdint_demo
